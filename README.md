@@ -51,6 +51,6 @@ FACENA – Universidad Nacional del Nordeste (UNNE) · Corrientes, Argentina
 
 ## 📬 Contacto y Disponibilidad
 
-- **LinkedIn:** [linkedin.com/in/lisandrogomez-af](https://www.linkedin.com/in/lisandrogomez-dev/)
+- **LinkedIn:** [linkedin.com/in/lisandrogomez-dev](https://www.linkedin.com/in/lisandrogomez-dev/)
 - **Email:** lisandroygomezhertler.99@gmail.com
 - **Disponibilidad:** Full-time · Remoto, híbrido o presencial (AI Engineer Jr. / Python & LLM Developer)
